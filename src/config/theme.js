@@ -1,6 +1,6 @@
 // Centralized theme configuration
-export const GOLD = '#d4af37';
-export const GOLD_GRADIENT = `linear-gradient(135deg, ${GOLD}, #b57c1c)`;
+export const PURPLE = '#6100FF'; // Exact match to the Rafenthic logo
+export const PURPLE_GRADIENT = 'linear-gradient(135deg, #6100FF 0%, #B388FF 100%)';
 
 export const MATERIALS = [
     { name: 'Matte Alabaster', hex: '#E6E4DF' },

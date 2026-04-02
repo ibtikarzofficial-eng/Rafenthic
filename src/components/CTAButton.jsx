@@ -1,5 +1,5 @@
 import React from 'react';
-import { GOLD } from '../config/theme';
+import { PURPLE } from '../config/theme';
 
 export default function CTAButton({ onClick, isLightMode }) {
     return (

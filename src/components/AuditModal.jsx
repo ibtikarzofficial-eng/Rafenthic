@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { GOLD, GOLD_GRADIENT } from '../config/theme';
+import { PURPLE, PURPLE_GRADIENT } from '../config/theme';
 
 export default function AuditModal({ open, onClose, isLightMode }) {
     const [form, setForm] = useState({ name: '', email: '', message: '' });
@@ -34,7 +34,7 @@ export default function AuditModal({ open, onClose, isLightMode }) {
         if (!validate()) return;
 
         const waNumber = "923247556451";
-        const waMessage = `*New Digital Audit Request - IbtikarZ*%0A%0A*Name:* ${form.name}%0A*Email:* ${form.email}%0A*Project Details:* ${form.message || 'No details provided.'}`;
+        const waMessage = `*New Digital Audit Request - Rafenthic*%0A%0A*Name:* ${form.name}%0A*Email:* ${form.email}%0A*Project Details:* ${form.message || 'No details provided.'}`;
         window.open(`https://wa.me/${waNumber}?text=${waMessage}`, '_blank');
 
         setForm({ name: '', email: '', message: '' });
@@ -65,11 +65,11 @@ export default function AuditModal({ open, onClose, isLightMode }) {
                         style={{ backgroundColor: theme.bg, borderColor: theme.panelBorder }}
                     >
                         <div className="flex items-center gap-3 mb-6">
-                            <div className="w-10 h-10 rounded-full flex items-center justify-center" style={{ background: GOLD_GRADIENT }}>
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000" strokeWidth="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                            <div className="w-10 h-10 flex items-center justify-center">
+                                <img src="/rafenthic-logo.png" alt="R" className="w-full h-full object-contain" />
                             </div>
                             <div>
-                                <p style={{ color: GOLD }} className="text-[10px] tracking-[0.4em] uppercase font-bold">IbtikarZ</p>
+                                <p style={{ color: PURPLE }} className="text-[10px] tracking-[0.4em] uppercase font-bold">Rafenthic</p>
                                 <h2 className="text-lg font-semibold tracking-tight" style={{ color: theme.text }}>Direct WhatsApp Connect</h2>
                             </div>
                         </div>
@@ -107,7 +107,7 @@ export default function AuditModal({ open, onClose, isLightMode }) {
                             <button
                                 type="submit"
                                 className="text-black text-[10px] tracking-[0.3em] font-bold py-4 mt-2 uppercase transition-transform hover:scale-[1.02] rounded-lg"
-                                style={{ background: GOLD_GRADIENT }}
+                                style={{ background: PURPLE_GRADIENT }}
                             >
                                 Connect on WhatsApp
                             </button>

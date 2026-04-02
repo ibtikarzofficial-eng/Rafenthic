@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { GOLD } from '../config/theme';
+import { PURPLE } from '../config/theme';
 
 export default function RoomInfoPanel({ activeInfo, stationIdx, theme }) {
     return (
@@ -14,10 +14,10 @@ export default function RoomInfoPanel({ activeInfo, stationIdx, theme }) {
                         exit={{ opacity: 0, x: 10 }}
                         transition={{ duration: 0.5 }}
                         className="w-[240px] md:w-[300px] backdrop-blur-[40px] p-6 md:p-8 border-l-[0.5px] pointer-events-auto"
-                        style={{ backgroundColor: theme.panel, borderLeftColor: GOLD }}
+                        style={{ backgroundColor: theme.panel, borderLeftColor: PURPLE }}
                     >
                         <div className="flex items-center gap-4 mb-4">
-                            <span style={{ color: GOLD }} className="text-[10px] tracking-[0.4em] font-bold">
+                            <span style={{ color: PURPLE }} className="text-[10px] tracking-[0.4em] font-bold">
                                 STATION 0{stationIdx + 1}
                             </span>
                             <div className="h-[0.5px] flex-1" style={{ backgroundColor: theme.panelBorder }} />

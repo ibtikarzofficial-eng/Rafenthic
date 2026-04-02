@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { GOLD, GOLD_GRADIENT } from '../config/theme';
+import { PURPLE, PURPLE_GRADIENT } from '../config/theme';
 
 export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
     const [activeTab, setActiveTab] = useState('overview');
@@ -86,7 +86,7 @@ export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
                     style={{ borderColor: theme.border }}
                 >
                     <div>
-                        <p className="text-[9px] tracking-[0.3em] uppercase font-bold" style={{ color: GOLD }}>
+                        <p className="text-[9px] tracking-[0.3em] uppercase font-bold" style={{ color: PURPLE }}>
                             Property Details
                         </p>
                         <h2 className="text-lg font-semibold mt-1" style={{ color: theme.text }}>
@@ -112,8 +112,8 @@ export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
                             onClick={() => setActiveTab(tab)}
                             className="flex-1 py-3 text-[9px] tracking-[0.2em] uppercase font-semibold transition-colors border-b-2"
                             style={{
-                                color: activeTab === tab ? GOLD : theme.textMuted,
-                                borderColor: activeTab === tab ? GOLD : 'transparent',
+                                color: activeTab === tab ? PURPLE : theme.textMuted,
+                                borderColor: activeTab === tab ? PURPLE : 'transparent',
                             }}
                         >
                             {tab}
@@ -164,7 +164,7 @@ export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
                                         >
                                             <div
                                                 className="w-1.5 h-1.5 rounded-full"
-                                                style={{ backgroundColor: GOLD }}
+                                                style={{ backgroundColor: PURPLE }}
                                             />
                                             <span className="text-[11px] leading-relaxed" style={{ color: theme.text }}>
                                                 {item}
@@ -197,20 +197,19 @@ export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
 
                     {/* Developer Info */}
                     <div className="mt-8 pt-6 border-t" style={{ borderColor: theme.border }}>
-                        <p className="text-[9px] tracking-[0.3em] uppercase font-bold mb-4" style={{ color: GOLD }}>
+                        <p className="text-[9px] tracking-[0.3em] uppercase font-bold mb-4" style={{ color: PURPLE }}>
                             Developed By
                         </p>
-                        <div className="flex items-center gap-4 mb-4">
-                            <div
-                                className="w-14 h-14 rounded-2xl flex items-center justify-center text-xl font-bold"
-                                style={{ background: GOLD_GRADIENT, color: '#000' }}
-                            >
-                                Z
-                            </div>
-                            <div>
-                                <p className="text-sm font-semibold" style={{ color: theme.text }}>Zameen Developers</p>
-                                <p className="text-[10px]" style={{ color: theme.textMuted }}>Trusted since 2010</p>
-                            </div>
+                        <div className="flex flex-col gap-1 mb-4">
+                            {/* Constrain by width, remove the rigid square background */}
+                            <img
+                                src="/rafenthic-logo.png"
+                                alt="Rafenthic IT Solutions"
+                                className="w-32 object-contain"
+                            />
+                            <p className="text-[10px] mt-2" style={{ color: theme.textMuted }}>
+                                Trusted since 2010
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -229,7 +228,7 @@ export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-full py-4 rounded-xl flex items-center justify-center gap-3 transition-all hover:scale-[1.02] active:scale-[0.98]"
-                        style={{ background: GOLD_GRADIENT, color: '#000' }}
+                        style={{ background: PURPLE_GRADIENT, color: '#000' }}
                     >
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                             <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
@@ -239,7 +238,7 @@ export default function PropertyInfoSidebar({ open, onClose, isLightMode }) {
 
                     {/* Contact Agent */}
                     <a
-                        href="mailto:info@ibtikarz.com"
+                        href="mailto:info@rafenthic.com"
                         className="w-full py-4 rounded-xl flex items-center justify-center gap-3 transition-all hover:scale-[1.02] active:scale-[0.98] border"
                         style={{
                             backgroundColor: theme.cardBg,

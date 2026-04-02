@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GOLD, GOLD_GRADIENT } from '../config/theme';
+import { PURPLE, PURPLE_GRADIENT } from '../config/theme';
 
 export default function LoadingScreen({ isLightMode }) {
     return (
@@ -16,20 +16,13 @@ export default function LoadingScreen({ isLightMode }) {
                     initial={{ scale: 0.8, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-                    className="text-center"
+                    className="text-center flex flex-col items-center"
                 >
-                    <h1
-                        className="text-3xl md:text-4xl font-bold tracking-tight"
-                        style={{ color: isLightMode ? '#1a1a1a' : '#ffffff' }}
-                    >
-                        IBTIKARZ<span style={{ color: GOLD }}>.</span>
-                    </h1>
-                    <p
-                        className="text-[8px] tracking-[0.5em] uppercase font-semibold mt-2"
-                        style={{ color: GOLD }}
-                    >
-                        Exclusive Architectural Visualizer
-                    </p>
+                    <img
+                        src="/rafenthic-logo.png"
+                        alt="Rafenthic IT Solutions"
+                        className="w-48 md:w-64 object-contain mb-4"
+                    />
                 </motion.div>
 
                 <motion.div
@@ -44,7 +37,7 @@ export default function LoadingScreen({ isLightMode }) {
                         animate={{ x: '100%' }}
                         transition={{ duration: 1.5, repeat: Infinity, ease: 'linear' }}
                         className="h-full w-full"
-                        style={{ background: GOLD_GRADIENT }}
+                        style={{ background: PURPLE_GRADIENT }}
                     />
                 </motion.div>
 

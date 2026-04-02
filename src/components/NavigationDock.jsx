@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { GOLD, MATERIALS } from '../config/theme';
+import { PURPLE, MATERIALS } from '../config/theme';
 
 // Just add these new props to the function signature (no other changes needed):
 export default function NavigationDock({
@@ -33,7 +33,7 @@ export default function NavigationDock({
                 <button
                     onClick={() => onSwitchView('exterior')}
                     className={`text-[9px] tracking-[0.3em] font-bold transition-colors ${view === 'exterior' ? 'text-[#d4af37]' : ''}`}
-                    style={{ color: view === 'exterior' ? GOLD : theme.textMuted }}
+                    style={{ color: view === 'exterior' ? PURPLE : theme.textMuted }}
                 >
                     EXTERIOR
                 </button>
@@ -41,7 +41,7 @@ export default function NavigationDock({
                 <button
                     onClick={() => onSwitchView('interior')}
                     className={`text-[9px] tracking-[0.3em] font-bold transition-colors ${view === 'interior' ? 'text-[#d4af37]' : ''}`}
-                    style={{ color: view === 'interior' ? GOLD : theme.textMuted }}
+                    style={{ color: view === 'interior' ? PURPLE : theme.textMuted }}
                 >
                     INTERIOR
                 </button>
@@ -61,7 +61,7 @@ export default function NavigationDock({
                                 <button
                                     onClick={onToggleNight}
                                     className="transition-colors hover:scale-110"
-                                    style={{ color: isNight ? GOLD : theme.textMuted }}
+                                    style={{ color: isNight ? PURPLE : theme.textMuted }}
                                     title={isNight ? 'Switch to Day' : 'Switch to Night'}
                                 >
                                     {isNight ? (
@@ -98,7 +98,7 @@ export default function NavigationDock({
                                     <button
                                         key={m.hex} onClick={() => onWallColorChange(m.hex)}
                                         className={`w-4 h-4 rounded-full transition-all duration-300 ${wallColor === m.hex ? 'scale-125 ring-1 ring-offset-2' : 'opacity-40 hover:opacity-100 hover:scale-110'}`}
-                                        style={{ backgroundColor: m.hex, '--tw-ring-color': GOLD, ringOffsetColor: theme.navBg }}
+                                        style={{ backgroundColor: m.hex, '--tw-ring-color': PURPLE, ringOffsetColor: theme.navBg }}
                                         title={m.name}
                                     />
                                 ))}
@@ -115,7 +115,7 @@ export default function NavigationDock({
                             >
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M19 12H5M12 19l-7-7 7-7" /></svg>
                             </button>
-                            <span style={{ color: GOLD }} className="text-[9px] tracking-[0.4em] font-bold w-24 text-center uppercase">
+                            <span style={{ color: PURPLE }} className="text-[9px] tracking-[0.4em] font-bold w-24 text-center uppercase">
                                 AREA 0{stationIdx + 1}
                             </span>
                             <button onClick={() => onStationChange((i) => (i + 1) % 3)} className="transition-colors hover:scale-110"

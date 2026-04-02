@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GOLD, INTERIOR_STATIONS } from '../config/theme';
+import { PURPLE, INTERIOR_STATIONS } from '../config/theme';
 
 export default function FloorplanRadar({ stationIdx, isLightMode, visible }) {
     if (!visible) return null;
@@ -80,11 +80,11 @@ export default function FloorplanRadar({ stationIdx, isLightMode, visible }) {
                     transition={{ type: 'spring', stiffness: 300, damping: 20 }}
                     className="absolute w-4 h-4 md:w-5 md:h-5 rounded-full"
                     style={{
-                        backgroundColor: GOLD,
+                        backgroundColor: PURPLE,
                         left: `${INTERIOR_STATIONS[stationIdx]?.floorplanPos?.x || 50}%`,
                         top: `${INTERIOR_STATIONS[stationIdx]?.floorplanPos?.y || 50}%`,
                         transform: 'translate(-50%, -50%)',
-                        boxShadow: `0 0 20px ${GOLD}, 0 0 40px ${GOLD}40`
+                        boxShadow: `0 0 20px ${PURPLE}, 0 0 40px ${PURPLE}40`
                     }}
                 >
                     {/* Pulse rings */}
@@ -101,7 +101,7 @@ export default function FloorplanRadar({ stationIdx, isLightMode, visible }) {
                             }}
                             className="absolute inset-0 rounded-full"
                             style={{
-                                border: `2px solid ${GOLD}`,
+                                border: `2px solid ${PURPLE}`,
                                 backgroundColor: 'transparent'
                             }}
                         />
@@ -112,7 +112,7 @@ export default function FloorplanRadar({ stationIdx, isLightMode, visible }) {
                 <div
                     className="absolute -top-3 left-1/2 transform -translate-x-1/2 px-3 py-1 rounded-full text-[7px] tracking-[0.25em] uppercase font-bold whitespace-nowrap shadow-lg"
                     style={{
-                        backgroundColor: GOLD,
+                        backgroundColor: PURPLE,
                         color: '#000000',
                     }}
                 >

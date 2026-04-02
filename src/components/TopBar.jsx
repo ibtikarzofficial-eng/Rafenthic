@@ -1,5 +1,5 @@
 import React from 'react';
-import { GOLD } from '../config/theme';
+import { PURPLE } from '../config/theme';
 
 export default function TopBar({
     isLightMode,
@@ -21,14 +21,14 @@ export default function TopBar({
 
     return (
         <header className="flex justify-between items-start pointer-events-auto">
-            <div className="group cursor-pointer">
-                <h1
-                    className="text-xl md:text-2xl font-bold tracking-tight flex items-baseline transition-transform group-hover:scale-[1.01]"
-                    style={{ color: theme.text }}
-                >
-                    IBTIKARZ<span style={{ color: GOLD }} className="ml-1 text-2xl md:text-3xl">.</span>
-                </h1>
-                <p style={{ color: GOLD }} className="text-[8px] md:text-[9px] tracking-[0.5em] uppercase font-semibold mt-2">
+            <div className="group cursor-pointer flex flex-col items-start">
+                <img
+                    src="/rafenthic-logo.png"
+                    alt="Rafenthic IT Solutions"
+                    className="w-36 md:w-48 object-contain transition-transform group-hover:scale-[1.01]"
+                />
+                {/* Keep the subtitle, but align it nicely below the scaled logo */}
+                <p style={{ color: PURPLE }} className="text-[8px] md:text-[9px] tracking-[0.4em] uppercase font-semibold mt-3 ml-1">
                     Exclusive Architectural Visualizer
                 </p>
             </div>
@@ -39,7 +39,7 @@ export default function TopBar({
                     onClick={onToggleGuidedTour}
                     title="Guided Tour (G)"
                     className={`${buttonClass} ${view === 'exterior' ? 'opacity-30 pointer-events-none' : ''}`}
-                    style={{ backgroundColor: theme.panel, borderColor: theme.panelBorder, color: guidedTourActive && view === 'interior' ? GOLD : theme.textMuted }}
+                    style={{ backgroundColor: theme.panel, borderColor: theme.panelBorder, color: guidedTourActive && view === 'interior' ? PURPLE : theme.textMuted }}
                 >
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                         <polygon points="5 3 19 12 5 21 5 3"></polygon>
@@ -63,7 +63,7 @@ export default function TopBar({
                     onClick={onToggleFloorplan}
                     title="Floorplan (R)"
                     className={`${buttonClass} ${view === 'exterior' ? 'opacity-30 pointer-events-none' : ''}`}
-                    style={{ backgroundColor: theme.panel, borderColor: theme.panelBorder, color: showFloorplan && view === 'interior' ? GOLD : theme.textMuted }}
+                    style={{ backgroundColor: theme.panel, borderColor: theme.panelBorder, color: showFloorplan && view === 'interior' ? PURPLE : theme.textMuted }}
                 >
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18M9 21V9" /></svg>
                 </button>
@@ -72,7 +72,7 @@ export default function TopBar({
                     onClick={onToggleMeasurement}
                     title="Measure (M)"
                     className={`${buttonClass} ${view === 'exterior' ? 'opacity-30 pointer-events-none' : ''}`}
-                    style={{ backgroundColor: theme.panel, borderColor: theme.panelBorder, color: measurementMode ? GOLD : theme.textMuted }}
+                    style={{ backgroundColor: theme.panel, borderColor: theme.panelBorder, color: measurementMode ? PURPLE : theme.textMuted }}
                 >
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M2 12h20M2 12l4-4M2 12l4 4M22 12l-4-4M22 12l-4 4" /></svg>
                 </button>

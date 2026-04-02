@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { GOLD } from '../config/theme';
+import { PURPLE } from '../config/theme';
 
 export default function MeasurementTool({ enabled, onClose, isLightMode }) {
     const [points, setPoints] = useState([]);
@@ -58,9 +58,9 @@ export default function MeasurementTool({ enabled, onClose, isLightMode }) {
 
             {points.length === 4 && (
                 <svg className="absolute inset-0 pointer-events-none">
-                    <line x1={points[0]} y1={points[1]} x2={points[2]} y2={points[3]} stroke={GOLD} strokeWidth="2" strokeDasharray="5,5" />
-                    <circle cx={points[0]} cy={points[1]} r="4" fill={GOLD} />
-                    <circle cx={points[2]} cy={points[3]} r="4" fill={GOLD} />
+                    <line x1={points[0]} y1={points[1]} x2={points[2]} y2={points[3]} stroke={PURPLE} strokeWidth="2" strokeDasharray="5,5" />
+                    <circle cx={points[0]} cy={points[1]} r="4" fill={PURPLE} />
+                    <circle cx={points[2]} cy={points[3]} r="4" fill={PURPLE} />
                 </svg>
             )}
         </div>

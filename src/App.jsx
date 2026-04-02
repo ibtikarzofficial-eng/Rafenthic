@@ -15,7 +15,7 @@ import FloorplanRadar from './components/FloorplanRadar';
 import MeasurementTool from './components/MeasurementTool';
 import GuidedTourOverlay from './components/GuidedTourOverlay';
 import PropertyInfoSidebar from './components/PropertyInfoSidebar';
-import { getTheme, GOLD, INTERIOR_STATIONS } from './config/theme';
+import { getTheme, PURPLE, INTERIOR_STATIONS } from './config/theme';
 
 export default function App() {
   const [view, setView] = useState('exterior');
@@ -237,7 +237,7 @@ export default function App() {
       </div>
 
       <AuditModal open={auditOpen} onClose={() => setAuditOpen(false)} isLightMode={isLightMode} />
-      <Loader containerStyles={{ background: isLightMode ? '#f5f5f0' : '#0a0a0a' }} barStyles={{ background: GOLD }} dataStyles={{ color: GOLD, fontSize: '10px', letterSpacing: '0.3em' }} />
+      <Loader containerStyles={{ background: isLightMode ? '#f5f5f0' : '#0a0a0a' }} barStyles={{ background: PURPLE }} dataStyles={{ color: PURPLE, fontSize: '10px', letterSpacing: '0.3em' }} />
       <PropertyInfoSidebar
         open={propertyInfoOpen}
         onClose={() => setPropertyInfoOpen(false)}

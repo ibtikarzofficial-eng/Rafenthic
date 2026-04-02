@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { GOLD } from '../config/theme';
+import { PURPLE } from '../config/theme';
 
 export default function GuidedTourOverlay({ active, isLightMode, currentStation, totalStations, onSkip, onNext, onPrevious }) {
     if (!active) return null;
@@ -28,7 +28,7 @@ export default function GuidedTourOverlay({ active, isLightMode, currentStation,
                     animate={{ width: `${progress}%` }}
                     transition={{ duration: 0.5 }}
                     className="h-full"
-                    style={{ backgroundColor: GOLD }}
+                    style={{ backgroundColor: PURPLE }}
                 />
             </div>
 
@@ -40,7 +40,7 @@ export default function GuidedTourOverlay({ active, isLightMode, currentStation,
                     className="px-6 py-2 rounded-full backdrop-blur-xl border shadow-xl"
                     style={{ backgroundColor: theme.bg, borderColor: theme.border }}
                 >
-                    <p className="text-[9px] tracking-[0.3em] uppercase font-bold" style={{ color: GOLD }}>
+                    <p className="text-[9px] tracking-[0.3em] uppercase font-bold" style={{ color: PURPLE }}>
                         Station {currentStation + 1} of {totalStations}
                     </p>
                 </motion.div>
@@ -68,7 +68,7 @@ export default function GuidedTourOverlay({ active, isLightMode, currentStation,
                     style={{
                         backgroundColor: theme.bg,
                         borderColor: theme.border,
-                        color: currentStation === 0 ? theme.textMuted : GOLD,
+                        color: currentStation === 0 ? theme.textMuted : PURPLE,
                     }}
                 >
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -77,7 +77,7 @@ export default function GuidedTourOverlay({ active, isLightMode, currentStation,
                 </button>
 
                 <div className="text-center">
-                    <p className="text-[8px] tracking-[0.2em] uppercase font-bold mb-1" style={{ color: GOLD }}>
+                    <p className="text-[8px] tracking-[0.2em] uppercase font-bold mb-1" style={{ color: PURPLE }}>
                         Guided Tour
                     </p>
                     <p className="text-[10px]" style={{ color: theme.textMuted }}>
@@ -92,7 +92,7 @@ export default function GuidedTourOverlay({ active, isLightMode, currentStation,
                     style={{
                         backgroundColor: theme.bg,
                         borderColor: theme.border,
-                        color: currentStation === totalStations - 1 ? theme.textMuted : GOLD,
+                        color: currentStation === totalStations - 1 ? theme.textMuted : PURPLE,
                     }}
                 >
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
